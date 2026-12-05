@@ -1,55 +1,47 @@
 # Emanuel Macêdo Luz
 
-APR Intern @Ambev | Ciências Contábeis | Dados | Automação | IA aplicada
+**Dados · Automação · IA aplicada · Sistemas · Impacto social**
 
-Estudante de Ciências Contábeis na UEFS e estagiário de Apuração de Resultados (APR) na Ambev, com experiência em análise de indicadores, integridade de dados, processos operacionais, implantação de software e desenvolvimento de soluções digitais. Também atuo como Diretor de Projetos e tenho experiência em logística reversa, operações B2C/B2B, sistemas ERP/SAP e automação com IA.
+Estudante de Ciências Contábeis na UEFS e estagiário de Apuração de Resultados (APR) na Ambev. Desenvolvo soluções digitais, análises, dashboards, automações e aplicações web com foco em eficiência operacional e impacto.
 
 ## Destaques
 
-- Aplicações web e PWAs para gestão, vendas e operações.
-- Automação de processos, IA generativa e prototipação de soluções.
+- Desenvolvimento de aplicações web, PWAs e sistemas de gestão.
 - Análise de dados, indicadores, dashboards e melhoria de processos.
+- Automação, IA generativa, agentes e prototipação de soluções.
 - Top 1% global no Replit.
+
+## Principais projetos
+
+### Dados, IA e automação
+
+- **EZ Quality Portal** — portal web para qualidade e operações.
+- **Painéis em HTML** — painéis e experimentos de visualização e gestão.
+- **Agentes e automações de IA** — experimentos com modelos generativos, fluxos automatizados e soluções locais.
+
+### Sistemas contábeis e financeiros
+
+- **EZ Contabilidade** — aplicação web voltada a rotinas e soluções contábeis.
+- **Conta Delas** — PWA apresentado no evento Dica de Amanhã para apoiar mulheres vendedoras do Feiraguay com vendas, fiado, Pix e MEI.
+- **Gestão Feiraguay** — próximo sistema completo para estoque, fluxo financeiro, vendas e operação das vendedoras.
+
+### Sites e aplicações web
+
+- **SICSA 2026** — site oficial do seminário internacional sobre sustentabilidade urbana: [sicsa2026.com](https://sicsa2026.com/). O evento recebeu o selo ODS Educação.
+- **IT Cont** — criação do site e atuação na organização do projeto.
+- **CRC-BA Jovem** e **PNAB** — aplicações web para iniciativas estudantis, culturais e profissionais.
 
 ## Liderança e impacto
 
 - **Tech Lead e organizador do Contador do Amanhã**, iniciativa de inovação, tecnologia e impacto social.
-- **Tech Lead e organizador do SICSA 2026**, seminário internacional sobre sustentabilidade urbana no semiárido baiano, com pesquisadores do Brasil, Portugal e Colômbia.
-- Desenvolvimento do [site oficial do SICSA 2026](https://sicsa2026.com/), realizado na UEFS, em Feira de Santana, de 24 a 28 de agosto de 2026.
-- Organização do SICSA 2026, reconhecido com selo ODS Educação.
-- Criação do site do IT Cont e atuação na organização do projeto.
+- **Tech Lead e organizador do SICSA 2026**, com participação de pesquisadores do Brasil, Portugal e Colômbia.
 - Atuação na Consulte Jr. e participação no EEJ.
-- Apresentação, no evento Dica de Amanhã, do **Conta Delas**, solução para mulheres vendedoras do Feiraguay.
 
-## Projetos por área
+## Prévia pública
 
-### Dados, IA e automação
+Conheça a prévia visual dos meus projetos no GitHub Pages:
 
-- [EZ Quality Portal](https://github.com/Dev-kenshi/https-ez-quality-portal.replit.app-) - portal web desenvolvido com TypeScript.
-- [Paineis em HTML](https://github.com/Dev-kenshi/Paineis-em-HTML) - painéis e experimentos de interface para visualização e gestão.
-- Experimentos com IA generativa, automação e agentes em desenvolvimento.
-
-### Sistemas contábeis e financeiros
-
-- [EZ Contabilidade](https://github.com/Dev-kenshi/EZ-Contabilidade) - aplicação web voltada a rotinas e soluções contábeis.
-- [Conta Delas](https://github.com/Dev-kenshi/conta-delas) - PWA para vendas, fiado, Pix e MEI.
-
-### Sites e aplicações web
-
-- [CRC-BA-JOVEM](https://github.com/Dev-kenshi/CRC-BA-JOVEM) - aplicação web para iniciativa estudantil e profissional.
-- [PNAB](https://github.com/Dev-kenshi/pnab) - aplicação web em JavaScript.
-- [SICSA 2026](https://sicsa2026.com/) - site oficial do seminário internacional.
-
-### Educação, eventos e impacto social
-
-- **Contador do Amanhã** - liderança técnica e desenvolvimento de soluções com impacto social.
-- **SICSA 2026** - organização, liderança técnica e presença digital do evento.
-- **IT Cont** - criação do site e organização do projeto.
-- **Consulte Jr. e EEJ** - atuação em projetos e eventos de formação e empreendedorismo.
-
-## Próximos desenvolvimentos
-
-Sistema completo de gestão para o Feiraguay, ampliando o Conta Delas para apoiar vendas, fiado, Pix, MEI, estoque, fluxo financeiro e operação das vendedoras.
+**[emanuel-mluz.github.io](https://emanuel-mluz.github.io/)**
 
 ## Tecnologias
 
@@ -59,4 +51,5 @@ TypeScript · JavaScript · HTML · PWA · Git/GitHub · SAP · Excel · dashboa
 
 - [LinkedIn](https://www.linkedin.com/in/emanuel-luz-b0649a235/)
 - [Currículo Lattes](https://lattes.cnpq.br/9805916180342178)
-- [Projetos públicos em desenvolvimento](https://github.com/Dev-kenshi?tab=repositories)
+- [Site do SICSA 2026](https://sicsa2026.com/)
+- [Perfil profissional no GitHub](https://github.com/emanuel-mluz)
